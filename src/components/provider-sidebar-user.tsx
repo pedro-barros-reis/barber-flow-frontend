@@ -80,28 +80,30 @@ export function ProviderSidebarUser({
               </div>
             </DropdownMenuLabel>
             <DropdownMenuSeparator />
-            <DropdownMenuItem>
-                <Sparkles />Upgrade to Pro
-              </DropdownMenuItem>
-              <DropdownMenuSeparator />
+            <DropdownMenuItem className="hover:bg-sidebar-border! cursor-pointer!">
+              <Sparkles />
+              Upgrade to Pro
+            </DropdownMenuItem>
+            <DropdownMenuSeparator />
             <DropdownMenuGroup>
-              <DropdownMenuItem>
+              <DropdownMenuItem className="hover:bg-sidebar-border! cursor-pointer!">
                 <UserCircle />
                 Perfil
               </DropdownMenuItem>
-              <DropdownMenuItem>
+              <DropdownMenuItem className="hover:bg-sidebar-border! cursor-pointer!">
                 <CreditCard />
                 Faturamento
               </DropdownMenuItem>
-              <DropdownMenuItem>
+              <DropdownMenuItem className="hover:bg-sidebar-border! cursor-pointer!">
                 <Bell />
                 Notificações
               </DropdownMenuItem>
             </DropdownMenuGroup>
             <DropdownMenuSeparator />
             <a href="/login" className="w-full">
-              <DropdownMenuItem>
-                <LogOut />Sair
+              <DropdownMenuItem className="hover:bg-sidebar-border! cursor-pointer!">
+                <LogOut />
+                Sair
               </DropdownMenuItem>
             </a>
           </DropdownMenuContent>

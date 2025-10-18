@@ -28,8 +28,8 @@ const data = {
     name: "Barber",
     email: "barber@example.com",
     avatar: "/avatars/shadcn.jpg",
-  }
-}
+  },
+};
 
 // Menu items.
 const items = [
