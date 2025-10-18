@@ -16,7 +16,7 @@ const LoginPage = () => {
           <p className="text-muted-foreground">Acesse sua conta</p>
         </div>
         <div className="card-premium">
-          <form>
+          <form noValidate>
             <FieldGroup>
               <FieldSet>
                 <FieldGroup>
@@ -34,6 +34,7 @@ const LoginPage = () => {
                     <FieldLabel htmlFor="password">Senha</FieldLabel>
                     <Input
                       id="password"
+                      type="password"
                       placeholder="••••••••"
                       required
                       className="h-10"
